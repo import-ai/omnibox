@@ -76,14 +76,6 @@ cp example.env .env
 bash scripts/dev.sh up -d --build
 ```
 
-## 迭代计划
-
-- [x] Agent、文件夹、文档公开分享
-- [x] 微信助手
-- [x] Open API
-- [x] 移动端 APP
-- [ ] 订阅
-
 ## 开源协议
 
 小黑 OmniBox 基于 [Apache License 2.0](./LICENSE) 开源。

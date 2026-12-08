@@ -74,14 +74,6 @@ cp example.env .env
 bash scripts/dev.sh up -d --build
 ```
 
-## Roadmap
-
-- [x] Agent, folder, and document public sharing
-- [x] WeChat Bot
-- [x] Open API
-- [x] Mobile APP
-- [ ] RSS Subscription
-
 ## License
 
 OmniBox is licensed under the [Apache License 2.0](./LICENSE).
